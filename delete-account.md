@@ -3,7 +3,7 @@
 This page explains how to delete your TTrack account and the data linked to it. It is the account-deletion link provided for Google Play.
 
 **App name:** TTrack
-**Developer:** [YOUR FULL NAME / BUSINESS NAME]
+**Developer:** TTrack (contact: mih10mac@gmail.com)
 
 ## Option 1: Delete inside the app (instant)
 

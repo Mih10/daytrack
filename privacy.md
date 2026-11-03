@@ -1,11 +1,11 @@
 # TTrack Privacy Policy
 
-**Effective date:** [DD Month YYYY]
-**Notice version:** 1.1 (matches the notice shown in the app)
+**Effective date:** 4 November 2026
+**Notice version:** 1.2 (matches the notice shown in the app)
 
 ## 1. Who we are
 
-TTrack ("the app", "we", "us") is operated by **[YOUR FULL NAME / BUSINESS NAME]**, [ADDRESS, CITY, STATE, INDIA]. For the purposes of the DPDP Act, we are the **Data Fiduciary** for the personal data described below.
+TTrack ("the app", "we", "us") is operated by an independent developer in India (contact: mih10mac@gmail.com). For the purposes of the DPDP Act, we are the **Data Fiduciary** for the personal data described below.
 
 **Grievance contact:** mih10mac@gmail.com (see section 10).
 

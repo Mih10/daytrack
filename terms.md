@@ -1,10 +1,10 @@
 # TTrack Terms of Service
 
-**Effective date:** [DD Month YYYY]
+**Effective date:** 4 November 2026
 
 ## 1. Agreement
 
-By creating an account or using TTrack ("the app"), you agree to these Terms and to our [Privacy Policy](privacy). If you do not agree, do not use the app. The app is operated by **[YOUR FULL NAME / BUSINESS NAME]** ("we", "us").
+By creating an account or using TTrack ("the app"), you agree to these Terms and to our [Privacy Policy](privacy). If you do not agree, do not use the app. The app is operated by an independent developer in India ("we", "us").
 
 ## 2. Who can use TTrack
 
@@ -47,7 +47,7 @@ To the extent allowed by law, we give no warranties about the app, and we are no
 
 ## 10. Governing law
 
-These Terms are governed by the laws of India. Courts at **[YOUR CITY, STATE]** have jurisdiction, subject to any mandatory consumer rights you may have.
+These Terms are governed by the laws of India. Courts in India have jurisdiction, subject to any mandatory consumer rights you may have.
 
 ## 11. Contact
 
