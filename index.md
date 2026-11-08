@@ -1,6 +1,6 @@
-# TTrack
+# Chandri Kram
 
-TTrack is a daily task tracker for Android. Plan your day, tick tasks off and see your progress.
+Chandri Kram is a daily task tracker for Android. Plan your day, tick tasks off and see your progress.
 
 - [Privacy Policy](privacy)
 - [Terms of Service](terms)

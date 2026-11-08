@@ -1,11 +1,11 @@
-# TTrack Privacy Policy
+# Chandri Kram Privacy Policy
 
 **Effective date:** 4 November 2026
 **Notice version:** 1.2 (matches the notice shown in the app)
 
 ## 1. Who we are
 
-TTrack ("the app", "we", "us") is operated by an independent developer in India (contact: mih10mac@gmail.com). For the purposes of the DPDP Act, we are the **Data Fiduciary** for the personal data described below.
+Chandri Kram ("the app", "we", "us") is operated by an independent developer in India (contact: mih10mac@gmail.com). For the purposes of the DPDP Act, we are the **Data Fiduciary** for the personal data described below.
 
 **Grievance contact:** mih10mac@gmail.com (see section 10).
 
@@ -80,11 +80,11 @@ No system is 100% secure. If a personal data breach affects you, we will notify 
 
 ## 9. Children
 
-TTrack is **only for people aged 18 and over**. We ask you to confirm your age at sign-up and we do not knowingly collect data from children. If you believe a child has an account, email us and we will delete it.
+Chandri Kram is **only for people aged 18 and over**. We ask you to confirm your age at sign-up and we do not knowingly collect data from children. If you believe a child has an account, email us and we will delete it.
 
 ## 10. Contact and grievance officer
 
-**Grievance Officer:** TTrack Support
+**Grievance Officer:** Chandri Kram Support
 **Email:** mih10mac@gmail.com
 
 We will acknowledge complaints within 48 hours and aim to resolve them within 30 days.
