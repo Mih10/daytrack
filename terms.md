@@ -1,12 +1,12 @@
-# Chandri Kram Terms of Service
+# Chandrakram Terms of Service
 
 **Effective date:** 4 November 2026
 
 ## 1. Agreement
 
-By creating an account or using Chandri Kram ("the app"), you agree to these Terms and to our [Privacy Policy](privacy). If you do not agree, do not use the app. The app is operated by an independent developer in India ("we", "us").
+By creating an account or using Chandrakram ("the app"), you agree to these Terms and to our [Privacy Policy](privacy). If you do not agree, do not use the app. The app is operated by an independent developer in India ("we", "us").
 
-## 2. Who can use Chandri Kram
+## 2. Who can use Chandrakram
 
 You must be **18 years or older** and able to enter a binding contract under Indian law. You confirm this when you sign up.
 
@@ -31,7 +31,7 @@ You agree not to:
 
 ## 6. Reminders
 
-Task reminders depend on your phone's settings (notification permission, battery saving, "Do not disturb", alarm permission). We do not guarantee that a reminder will appear on time or at all. **Do not rely on Chandri Kram for anything critical, such as medication or safety.**
+Task reminders depend on your phone's settings (notification permission, battery saving, "Do not disturb", alarm permission). We do not guarantee that a reminder will appear on time or at all. **Do not rely on Chandrakram for anything critical, such as medication or safety.**
 
 ## 7. Availability and changes
 
