@@ -1,7 +1,7 @@
 # Chandrakram Privacy Policy
 
-**Effective date:** 4 November 2026
-**Notice version:** 1.2 (matches the notice shown in the app)
+**Effective date:** 25 December 2026
+**Notice version:** 1.0 (matches the notice shown in the app)
 
 ## 1. Who we are
 
@@ -21,10 +21,12 @@ We collect only what the app needs to work:
 | Your tasks: title, notes, priority, category, date, optional time, completed or not | When you create or edit tasks | Yes, to use the app |
 | App settings: theme, colour and reminders | Stored on your phone only | - |
 | Profile: username, picture and a short "about me" | If you choose to set them up | No |
+| Profile photo | If you pick one from your gallery or take one with the camera, it is kept **on your phone only** and never uploaded. If you sign in with Google, your Google account photo is shown, loaded from Google. | No |
 | Your speech, turned into text by your phone | Only when you tap the microphone | No |
+| Crash reports: phone model, Android version, app version, a random install ID and the place in the code that failed | Automatically, if the app breaks. We do not put your email, name or tasks in them | Yes |
 | Consent record: which notice version you agreed to, the time, and your confirmation that you are 18+ | When you sign up | Yes |
 
-We do **not** collect your location, contacts, photos, phone number, device advertising ID or payment details. We do **not** use analytics or advertising tools.
+We do **not** collect your location, contacts, photos (a profile photo you choose never leaves your phone), phone number, device advertising ID or payment details. We do **not** use analytics or advertising tools.
 
 ## 3. Why we use it (purposes)
 
@@ -48,6 +50,7 @@ We use **Google Firebase** (Google LLC and its group companies) as our service p
 - **Firebase Authentication** - sign-in and account management.
 - **Cloud Firestore** - stores your tasks, profile and consent record. Our database is located in **Mumbai, India (asia-south1)**.
 - **Firebase App Check** - helps make sure requests come from the genuine app.
+- **Firebase Crashlytics** - collects crash reports so we can find and fix faults.
 - **Google Sign-In** - only if you choose it.
 - **Your phone's speech recognition (Google)** - only if you tap the microphone. It turns your speech into text on or through Google's speech service. We do not receive or store any audio, only the text you choose to add.
 
